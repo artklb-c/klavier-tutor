@@ -22,7 +22,8 @@ self.addEventListener('activate', (e) => {
 /** Startseite: neueste Fassung aus dem Netz, bei schlechter Verbindung nach 3 s die gespeicherte. */
 async function startPage(request) {
   const cached = await caches.match('./index.html');
-  const fresh = fetch(request);
+  // „no-cache“: immer beim Server nachfragen. GitHub Pages erlaubt sonst 10 Minuten lang die alte Startseite.
+  const fresh = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' });
   if (!cached) return fresh;
   const slow = new Promise((resolve) => setTimeout(() => resolve(cached), 3000));
   return Promise.race([fresh.then((r) => (r.ok ? r : cached)).catch(() => cached), slow]);
