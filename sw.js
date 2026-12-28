@@ -1,8 +1,8 @@
 // Offline-Start: Die App wird beim ersten Öffnen komplett auf dem Gerät abgelegt.
 // Diese Datei wird beim Bauen erzeugt (vite.config.ts); __FILES__ und __VERSION__ werden dort eingesetzt.
 const PREFIX = 'kt-app-';
-const CACHE = PREFIX + '0277b1ec8a76';
-const FILES = ["./assets/index-DEJQWHb7.js","./assets/index-DY_KKeGm.css","./assets/inter-latin-400-normal-BUn-TCDi.woff2","./assets/inter-latin-500-normal-Blzu4CY6.woff2","./assets/inter-latin-600-normal-Wun7TJiI.woff2","./assets/inter-latin-700-normal-BjA58v-Z.woff2","./assets/space-grotesk-latin-500-normal-teAZtytN.woff2","./assets/space-grotesk-latin-700-normal-tpkiPzVl.woff2","./assets/src-DSfHZzUT.js","./assets/worker-DYGfPAIY.js","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./klaenge-und-modell.txt","./lizenzen.md","./manifest.webmanifest","./models/basic-pitch/group1-shard1of1.bin","./models/basic-pitch/model.json"];
+const CACHE = PREFIX + 'ff0d01fad57b';
+const FILES = ["./assets/index-BdqFQjjU.css","./assets/index-DOXe2ZO6.js","./assets/inter-latin-400-normal-BUn-TCDi.woff2","./assets/inter-latin-500-normal-Blzu4CY6.woff2","./assets/inter-latin-600-normal-Wun7TJiI.woff2","./assets/inter-latin-700-normal-BjA58v-Z.woff2","./assets/space-grotesk-latin-500-normal-teAZtytN.woff2","./assets/space-grotesk-latin-700-normal-tpkiPzVl.woff2","./assets/src-CS57pnda.js","./assets/worker-DYGfPAIY.js","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./klaenge-und-modell.txt","./lizenzen.md","./manifest.webmanifest","./models/basic-pitch/group1-shard1of1.bin","./models/basic-pitch/model.json"];
 
 self.addEventListener('install', (e) => {
   // Bewusst ohne skipWaiting: eine offene App behält ihre Dateien, bis sie geschlossen wird.
