@@ -11,6 +11,9 @@ Klänge (werden erst beim Auswählen von den jeweiligen Anbietern geladen):
   Orgel, Synth-Pad, Streicher: MusyngKite-Soundfont, CC BY-SA 3.0
     https://github.com/gleitz/midi-js-soundfonts
 
+Schriften: Inter und Space Grotesk, SIL Open Font License 1.1
+  https://github.com/rsms/inter · https://github.com/floriankarsten/space-grotesk
+
 Umverpacken von Videos: Mediabunny, MPL 2.0 (unverändert benutzt)
   https://github.com/Vanilagy/mediabunny
 Außerdem in der Erkennung: TensorFlow.js (Apache License 2.0), @tonejs/midi (MIT)
