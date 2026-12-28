@@ -1,0 +1,18 @@
+Klavier-Tutor – Hinweise zu Modell und Klängen
+
+Noten-Erkennung: Basic Pitch, Spotify AB, Apache License 2.0
+  https://github.com/spotify/basic-pitch-ts
+
+Klänge (werden erst beim Auswählen von den jeweiligen Anbietern geladen):
+  Flügel: Splendid Grand Piano, Akai, gemeinfrei
+    https://github.com/sfzinstruments/SplendidGrandPiano
+  E-Piano: Greg Sullivan E-Pianos (Wurlitzer EP200), CC BY 3.0
+    https://github.com/sfzinstruments/GregSullivan.E-Pianos
+  Orgel, Synth-Pad, Streicher: MusyngKite-Soundfont, CC BY-SA 3.0
+    https://github.com/gleitz/midi-js-soundfonts
+
+Umverpacken von Videos: Mediabunny, MPL 2.0 (unverändert benutzt)
+  https://github.com/Vanilagy/mediabunny
+Außerdem in der Erkennung: TensorFlow.js (Apache License 2.0), @tonejs/midi (MIT)
+  https://github.com/tensorflow/tfjs · https://github.com/Tonejs/Midi
+Weitere Bibliotheken in der App: siehe lizenzen.md
